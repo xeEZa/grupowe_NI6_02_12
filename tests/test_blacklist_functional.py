@@ -47,7 +47,6 @@ def test_default_blacklist_file_is_loaded():
 
 
 def test_is_tenant_blacklisted(tmp_path):
-    """Metoda is_tenant_blacklisted(name) sprawdza, czy najemca znajduje się na czarnej liście."""
     apartments_file, tenants_file, bills_file, transfers_file = _create_empty_base_files(tmp_path)
     blacklist_file = tmp_path / "blacklist.json"
     blacklist_file.write_text(
