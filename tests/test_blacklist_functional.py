@@ -73,7 +73,6 @@ def test_is_tenant_blacklisted(tmp_path):
 
 
 def test_is_tenant_blacklisted_when_list_is_empty(tmp_path):
-    """Dla pustej czarnej listy metoda powinna zwracać False."""
     apartments_file, tenants_file, bills_file, transfers_file = _create_empty_base_files(tmp_path)
     blacklist_file = tmp_path / "blacklist.json"
     blacklist_file.write_text(json.dumps([]), encoding="utf-8")
